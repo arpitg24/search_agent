@@ -1,0 +1,92 @@
+Backend engineer with ~3 years of experience specializing in scalable backend systems,
+distributed systems, AI infrastructure, and high-performance microservices.
+
+Currently working at Enphase Energy as a Software Developer building and optimizing
+algorithm-heavy backend services using Flask, Redis, MySQL, MongoDB, AWS, and microservice architecture.
+Designed and optimized tariff computation systems handling production traffic with heavy caching and
+efficient database access patterns. Improved API latency from 4s to 2s using Redis caching and query optimization.
+Worked on internal API replacement initiatives resulting in 40% vendor cost reduction.
+Focused heavily on maintainability, testability, scalability, and backend architecture.
+
+Strong experience with:
+- Python backend engineering
+- Flask microservices
+- REST API architecture
+- Redis caching
+- MongoDB and MySQL optimization
+- AWS infrastructure
+- Docker
+- Microservices
+- Distributed systems
+- System design
+- Backend scalability
+- API validation frameworks
+- pytest/testing
+- Performance optimization
+- Backend reliability engineering
+
+Previously worked on AI infrastructure and semantic retrieval systems at HireQuotient.
+Built and optimized RAG pipelines for resume-job matching systems using cosine similarity retrieval,
+LLM-based ranking, and semantic search workflows.
+Built scalable keyword extraction pipelines for 1M+ job descriptions using parallel batch processing
+and intelligent filtering pipelines to optimize token usage.
+
+Experience with:
+- RAG systems
+- Embeddings
+- Semantic retrieval
+- LLM pipelines
+- Vector search
+- Information retrieval systems
+- AI infrastructure
+- Parallel processing systems
+- AI-assisted ranking systems
+- Retrieval optimization
+- Candidate-job matching systems
+
+Worked on large-scale data engineering systems at BNY Mellon using Apache Spark for high-volume
+data processing pipelines and backend data infrastructure.
+
+Built distributed communication systems using gRPC interfaces between C++ and Python systems
+for AI training and execution pipelines in robotics-focused environments.
+
+Built ArchScope, a web-based HLD analyzer for architecture simulation, latency analysis,
+bottleneck visualization, and scalable systems reasoning.
+Focused on distributed systems analysis, traffic simulation, scalability bottlenecks,
+and backend architecture visualization.
+
+Education:
+B.Tech in Electrical Engineering from IIT Kharagpur (2019–2023).
+
+Strong exposure to systems thinking, algorithmic problem solving,
+distributed systems concepts, and engineering-focused project environments.
+
+Worked on robotics and distributed AI systems in the Kharagpur RoboSoccer Students Group,
+including building gRPC-based communication interfaces between C++ and Python systems
+to improve AI training and execution workflows.
+
+Mentored 25+ professionals through Bosscoder in DSA, competitive programming,
+backend engineering fundamentals, and system design,
+helping engineers transition into software engineering roles.
+
+Strong interest in:
+- Backend Engineering
+- Platform Engineering
+- Distributed Systems
+- AI Infrastructure
+- Applied AI Engineering
+- Data Infrastructure
+- Scalable Systems
+- Infrastructure-heavy startups
+- Product engineering teams
+- High-scale backend systems
+- AI platform engineering
+- Retrieval systems
+- System architecture
+- Engineering productivity platforms
+
+Preferred technologies:
+Python, Flask, FastAPI, Redis, Kafka, Spark, AWS, Docker, Kubernetes,
+MongoDB, MySQL, PostgreSQL, gRPC, Distributed Systems,
+RAG, LLM systems, Semantic Search, Microservices, API Architecture,
+System Design, Backend Infrastructure.

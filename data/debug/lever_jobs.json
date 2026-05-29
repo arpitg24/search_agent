@@ -1,0 +1,24 @@
+[
+  {
+    "source": "lever",
+    "external_id": "8b9f5f14-8f20-4e24-9488-ffbd49a8d964",
+    "company": "smart-working-solutions",
+    "title": "Senior Backend Developer - C# and .NET 10 (Remote, Contractual) [AS239]",
+    "location": "India",
+    "url": "https://jobs.lever.co/smart-working-solutions/8b9f5f14-8f20-4e24-9488-ffbd49a8d964",
+    "raw_description": "About Smart Working\nAt Smart Working, we believe your job should not only look right on paper but also feel right every day. This isn\u2019t just another remote opportunity - it\u2019s about finding where you truly belong, no matter where you are. From day one, you\u2019re welcomed into a genuine community that values your growth and well-being.\n\nOur mission is simple: to break down geographic barriers and connect skilled professionals with outstanding global teams and products for full-time, long-term roles. We help you discover meaningful work with teams that invest in your success, where you\u2019re empowered to grow personally and professionally.\n\nJoin one of the highest-rated workplaces on Glassdoor and experience what it means to thrive in a truly remote-first world.\n\nAbout the Role\nWe are looking for a Senior Backend Developer to join a collaborative product engineering team building and scaling a modern accommodation booking platform used by corporate travellers worldwide.\n\nThis role is focused on developing and evolving scalable backend services and APIs using C# and .NET 10, helping power critical booking, quoting, integration, and search functionality across the platform.\n\nYou will work closely with Product Managers, QA Engineers, Data teams, and other Engineers to deliver reliable, maintainable, and high-performing backend systems. The role involves a strong focus on API integrations, observability, CI/CD, and backend reliability in a fast-paced product environment.\n\u00a0\nThe team is currently focused on scaling and enhancing an internal accommodation booking engine, including:\nAccommodation search optimisation and advanced filtering\nAI-enhanced quoting and booking experiences\nReal-time integrations with third-party systems for booking management and synchronisation\nPlatform scalability, observability, and reliability improvements\nThis is a collaborative, backend-focused role suited to someone who enjoys solving complex integration and API challenges while contributing to engineering quality and platform evolution.\n",
+    "posted_at": "2026-05-19 20:35:48.265000",
+    "fetched_at": "2026-05-21T12:20:17.558850"
+  },
+  {
+    "source": "lever",
+    "external_id": "4b89b4f9-fa5e-47c9-a01b-0755bf825e89",
+    "company": "smart-working-solutions",
+    "title": "Software/Data Engineer - AWS & Python (Remote, Full-Time) [IS008]",
+    "location": "India",
+    "url": "https://jobs.lever.co/smart-working-solutions/4b89b4f9-fa5e-47c9-a01b-0755bf825e89",
+    "raw_description": "About Smart Working\nAt Smart Working, we believe your job should not only look right on paper but also feel right every day. This isn\u2019t just another remote opportunity - it\u2019s about finding where you truly belong, no matter where you are. From day one, you\u2019re welcomed into a genuine community that values your growth and well-being.\nOur mission is simple: to break down geographic barriers and connect skilled professionals with outstanding global teams and products for full-time, long-term roles. We help you discover meaningful work with teams that invest in your success, where you\u2019re empowered to grow personally and professionally.\nJoin one of the highest-rated workplaces on Glassdoor and experience what it means to thrive in a truly remote-first world.\nAbout the Role\nWe are looking for a hands-on Software / Data Engineer to own and maintain a modern cloud-based data platform focused on EV repair cost intelligence and analytics.\nYou will work across backend engineering, AWS infrastructure, data pipelines, and analytics systems, helping maintain and evolve a platform used by insurers and automotive organisations to better understand EV repair risk and pricing.\nThis is a highly practical engineering role suited to someone who enjoys taking ownership of systems end-to-end, solving real operational problems, and improving reliability, scalability, and maintainability across a growing platform.\nThe environment is lean, collaborative, and fast-moving, with significant autonomy and responsibility from day one.\n",
+    "posted_at": "2026-05-18 16:12:03.151000",
+    "fetched_at": "2026-05-21T12:20:17.558926"
+  }
+]
